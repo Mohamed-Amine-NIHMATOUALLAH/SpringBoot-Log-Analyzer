@@ -49,7 +49,7 @@ Spring-Boot-Log-Analyzer/
 
 #### 1️⃣ Clone Repository
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Mohamed-Amine-NIHMATOUALLAH/SpringBoot-Log-Analyzer.git
 cd Spring-Boot-Log-Analyzer
 ```
 
